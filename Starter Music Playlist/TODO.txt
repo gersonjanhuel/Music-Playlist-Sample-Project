@@ -1,0 +1,11 @@
+NEW REQUIREMENTS!!!
+
+# Implementing Struct #
+1# UI: pisahkan title lagu dan judul lagu.
+2# Data: setiap song punya artwork dan duration masing2.
+
+# Implementing Class #
+3# User bisa marking lagu yang dia suka di halaman detail.
+4# User bisa liat lagu yg dia suka, di daftar lagu.
+5# Ada jumlah "favorite songs" di halaman Profile.
+
